@@ -1,0 +1,623 @@
+[
+  {
+    "id": 1,
+    "name": "Honda Brush Cutter UMK-435",
+    "category": "Brush Cutters",
+    "price": 18500,
+    "oldPrice": 21500,
+    "description": "4-stroke Honda engine, fuel efficient, low vibration.",
+    "image": "images/products/1/main.png"
+  },
+  {
+    "id": 2,
+    "name": "Sonali Brush Cutter HE35BC",
+    "category": "Brush Cutters",
+    "price": 42000,
+    "oldPrice": 45000,
+    "description": "Honda GX35 engine, backpack type, 4-strokes gas-powered brush cutter.",
+    "image": "images/products/2/main.png"
+  },
+  {
+    "id": 3,
+    "name": "Koshin Brush Cutter GX50",
+    "category": "Brush Cutters",
+    "price": 16000,
+    "oldPrice": 19000,
+    "description": "50cc engine, heavy duty brush cutter for tough grasses.",
+    "image": "images/products/3/main.png"
+  },
+  {
+    "id": 4,
+    "name": "Loncin Brush Cutter 40cc",
+    "category": "Brush Cutters",
+    "price": 15000,
+    "oldPrice": 17500,
+    "description": "40cc engine, lightweight and powerful.",
+    "image": "images/products/4/main.png"
+  },
+  {
+    "id": 5,
+    "name": "Tanisha Multi-Function Brush Cutter",
+    "category": "Brush Cutters",
+    "price": 18000,
+    "oldPrice": 21000,
+    "description": "Multi-functional brush cutter with multiple attachments.",
+    "image": "images/products/5/main.png"
+  },
+  {
+    "id": 6,
+    "name": "Grace Brush Cutter 30cc",
+    "category": "Brush Cutters",
+    "price": 13000,
+    "oldPrice": 16000,
+    "description": "Compact and easy to start brush cutter.",
+    "image": "images/products/6/main.png"
+  },
+  {
+    "id": 7,
+    "name": "Tanisha Premium Brush Cutter 52cc",
+    "category": "Brush Cutters",
+    "price": 20000,
+    "oldPrice": 23000,
+    "description": "52cc high performance brush cutter.",
+    "image": "images/products/7/main.png"
+  },
+  {
+    "id": 8,
+    "name": "Honda Brush Cutter UMR435T",
+    "category": "Brush Cutters",
+    "price": 19000,
+    "oldPrice": 22000,
+    "description": "Backpack brush cutter with 4-stroke Honda engine.",
+    "image": "images/products/8/main.png"
+  },
+  {
+    "id": 9,
+    "name": "Sonali HT45 Brush Cutter",
+    "category": "Brush Cutters",
+    "price": 17000,
+    "oldPrice": 20000,
+    "description": "High torque 45cc brush cutter.",
+    "image": "images/products/9/main.png"
+  },
+  {
+    "id": 10,
+    "name": "Koshin KM40 Brush Cutter",
+    "category": "Brush Cutters",
+    "price": 15500,
+    "oldPrice": 18500,
+    "description": "Ergonomic design with powerful engine.",
+    "image": "images/products/10/main.png"
+  },
+  {
+    "id": 11,
+    "name": "Loncin LV35 Brush Cutter",
+    "category": "Brush Cutters",
+    "price": 14000,
+    "oldPrice": 16500,
+    "description": "Low vibration and noise for comfortable operation.",
+    "image": "images/products/11/main.png"
+  },
+  {
+    "id": 12,
+    "name": "Grace GC31 Brush Cutter",
+    "category": "Brush Cutters",
+    "price": 12500,
+    "oldPrice": 15000,
+    "description": "31cc two-stroke engine, ideal for light cutting tasks.",
+    "image": "images/products/12/main.png"
+  },
+  {
+    "id": 13,
+    "name": "Tanisha DC50 Brush Cutter",
+    "category": "Brush Cutters",
+    "price": 21000,
+    "oldPrice": 24000,
+    "description": "Commercial grade brush cutter with long-lasting performance.",
+    "image": "images/products/13/main.png"
+  },
+  {
+    "id": 14,
+    "name": "Honda UMK450 Brush Cutter",
+    "category": "Brush Cutters",
+    "price": 23000,
+    "oldPrice": 26000,
+    "description": "50cc Honda engine, excellent fuel economy.",
+    "image": "images/products/14/main.png"
+  },
+  {
+    "id": 15,
+    "name": "Koshin Lawn Mower LM-53",
+    "category": "Lawn Mowers",
+    "price": 22500,
+    "oldPrice": 25000,
+    "description": "53cm cutting width, professional grade lawn mower with steel deck.",
+    "image": "images/products/15/main.png"
+  },
+  {
+    "id": 16,
+    "name": "Sonali Self-Propelled Lawn Mower SPL-21",
+    "category": "Lawn Mowers",
+    "price": 46000,
+    "oldPrice": 50000,
+    "description": "163cc self-propelled lawn mower with adjustable cutting height.",
+    "image": "images/products/16/main.png"
+  },
+  {
+    "id": 17,
+    "name": "Honda Lawn Mower HRJ196",
+    "category": "Lawn Mowers",
+    "price": 65000,
+    "oldPrice": 70000,
+    "description": "Professional Honda engine lawn mower with dual blades.",
+    "image": "images/products/17/main.png"
+  },
+  {
+    "id": 18,
+    "name": "Koshin Electric Lawn Mower EM50",
+    "category": "Lawn Mowers",
+    "price": 18000,
+    "oldPrice": 21000,
+    "description": "Electric lawn mower for small gardens.",
+    "image": "images/products/18/main.png"
+  },
+  {
+    "id": 19,
+    "name": "Loncin Push Lawn Mower LP40",
+    "category": "Lawn Mowers",
+    "price": 20000,
+    "oldPrice": 23000,
+    "description": "40cm cutting width, push type lawn mower with Briggs & Stratton engine.",
+    "image": "images/products/19/main.png"
+  },
+  {
+    "id": 20,
+    "name": "Tanisha Smart Lawn Mower TS45",
+    "category": "Lawn Mowers",
+    "price": 25000,
+    "oldPrice": 28000,
+    "description": "Smart control lawn mower with ergonomic handle.",
+    "image": "images/products/20/main.png"
+  },
+  {
+    "id": 21,
+    "name": "Grace GLM530 Lawn Mower",
+    "category": "Lawn Mowers",
+    "price": 24000,
+    "oldPrice": 27000,
+    "description": "Durable lawn mower with large grass bag.",
+    "image": "images/products/21/main.png"
+  },
+  {
+    "id": 22,
+    "name": "Honda HRU216 Lawn Mower",
+    "category": "Lawn Mowers",
+    "price": 75000,
+    "oldPrice": 80000,
+    "description": "Commercial grade Honda lawn mower for heavy-duty use.",
+    "image": "images/products/22/main.png"
+  },
+  {
+    "id": 23,
+    "name": "Robin Power Tiller FT-650",
+    "category": "Power Tillers",
+    "price": 45000,
+    "oldPrice": 50000,
+    "description": "163cc engine, ideal for small & medium farms.",
+    "image": "images/products/23/main.png"
+  },
+  {
+    "id": 24,
+    "name": "Sonali Power Tiller PT-700",
+    "category": "Power Tillers",
+    "price": 55000,
+    "oldPrice": 60000,
+    "description": "Durable power tiller with high torque engine.",
+    "image": "images/products/24/main.png"
+  },
+  {
+    "id": 25,
+    "name": "Koshin Mini Power Tiller MT-50",
+    "category": "Power Tillers",
+    "price": 30000,
+    "oldPrice": 35000,
+    "description": "Compact and lightweight tiller for small plots.",
+    "image": "images/products/25/main.png"
+  },
+  {
+    "id": 26,
+    "name": "Loncin Power Tiller LT-90",
+    "category": "Power Tillers",
+    "price": 40000,
+    "oldPrice": 45000,
+    "description": "90cc powerful engine for efficient soil preparation.",
+    "image": "images/products/26/main.png"
+  },
+  {
+    "id": 27,
+    "name": "Grace Power Tiller GP-70",
+    "category": "Power Tillers",
+    "price": 38000,
+    "oldPrice": 42000,
+    "description": "Versatile tiller with adjustable tilling depth.",
+    "image": "images/products/27/main.png"
+  },
+  {
+    "id": 28,
+    "name": "Tanisha Deluxe Power Tiller TD-80",
+    "category": "Power Tillers",
+    "price": 52000,
+    "oldPrice": 57000,
+    "description": "Premium power tiller with robust construction.",
+    "image": "images/products/28/main.png"
+  },
+  {
+    "id": 29,
+    "name": "Loncin Chain Saw CS-5200",
+    "category": "Chain Saws",
+    "price": 16500,
+    "oldPrice": 18000,
+    "description": "52cc engine, 20-inch bar, high performance chainsaw.",
+    "image": "images/products/29/main.png"
+  },
+  {
+    "id": 30,
+    "name": "Honda Chain Saw HC-45",
+    "category": "Chain Saws",
+    "price": 22000,
+    "oldPrice": 25000,
+    "description": "45cc Honda engine chainsaw for professional use.",
+    "image": "images/products/30/main.png"
+  },
+  {
+    "id": 31,
+    "name": "Koshin Chain Saw KS-38",
+    "category": "Chain Saws",
+    "price": 15000,
+    "oldPrice": 17500,
+    "description": "38cc chainsaw suitable for light to medium tasks.",
+    "image": "images/products/31/main.png"
+  },
+  {
+    "id": 32,
+    "name": "Sonali Chain Saw SS-6200",
+    "category": "Chain Saws",
+    "price": 18000,
+    "oldPrice": 20000,
+    "description": "62cc powerful chainsaw with anti-vibration handle.",
+    "image": "images/products/32/main.png"
+  },
+  {
+    "id": 33,
+    "name": "Grace Chain Saw GC-52",
+    "category": "Chain Saws",
+    "price": 16000,
+    "oldPrice": 18500,
+    "description": "52cc chainsaw with automatic chain lubrication.",
+    "image": "images/products/33/main.png"
+  },
+  {
+    "id": 34,
+    "name": "Tanisha Professional Chain Saw TP-58",
+    "category": "Chain Saws",
+    "price": 19000,
+    "oldPrice": 22000,
+    "description": "58cc professional grade chainsaw.",
+    "image": "images/products/34/main.png"
+  },
+  {
+    "id": 35,
+    "name": "Loncin Electric Chain Saw LE-40",
+    "category": "Chain Saws",
+    "price": 12000,
+    "oldPrice": 14000,
+    "description": "Electric chainsaw with 16-inch bar.",
+    "image": "images/products/35/main.png"
+  },
+  {
+    "id": 36,
+    "name": "Koshin Heavy-Duty Chain Saw KH-62",
+    "category": "Chain Saws",
+    "price": 21000,
+    "oldPrice": 24000,
+    "description": "Heavy-duty chainsaw for rigorous cutting jobs.",
+    "image": "images/products/36/main.png"
+  },
+  {
+    "id": 37,
+    "name": "Sonali CS-45 Chain Saw",
+    "category": "Chain Saws",
+    "price": 14000,
+    "oldPrice": 16000,
+    "description": "Compact chainsaw ideal for home gardening.",
+    "image": "images/products/37/main.png"
+  },
+  {
+    "id": 38,
+    "name": "Grace GS-380 Chain Saw",
+    "category": "Chain Saws",
+    "price": 13000,
+    "oldPrice": 15000,
+    "description": "38cc chainsaw with lightweight design.",
+    "image": "images/products/38/main.png"
+  },
+  {
+    "id": 39,
+    "name": "Koshin Fogger Machine KF-50",
+    "category": "Fogger Machines",
+    "price": 35000,
+    "oldPrice": 40000,
+    "description": "Thermal fogger machine for disinfecting and pest control.",
+    "image": "images/products/39/main.png"
+  },
+  {
+    "id": 40,
+    "name": "Sonali Fogger Machine SF-35",
+    "category": "Fogger Machines",
+    "price": 32000,
+    "oldPrice": 36000,
+    "description": "35cc fogger machine for agricultural use.",
+    "image": "images/products/40/main.png"
+  },
+  {
+    "id": 41,
+    "name": "Grace Fogger Machine GF-40",
+    "category": "Fogger Machines",
+    "price": 30000,
+    "oldPrice": 34000,
+    "description": "Fogger machine with high fogging efficiency.",
+    "image": "images/products/41/main.png"
+  },
+  {
+    "id": 42,
+    "name": "Tanisha Portable Fogger TP-20",
+    "category": "Fogger Machines",
+    "price": 28000,
+    "oldPrice": 32000,
+    "description": "Portable fogger for gardens and indoor spaces.",
+    "image": "images/products/42/main.png"
+  },
+  {
+    "id": 43,
+    "name": "Loncin Heavy Fogger LH-60",
+    "category": "Fogger Machines",
+    "price": 38000,
+    "oldPrice": 42000,
+    "description": "Heavy-duty fogger machine for large areas.",
+    "image": "images/products/43/main.png"
+  },
+  {
+    "id": 44,
+    "name": "Koshin High Pressure Washer KW-2000",
+    "category": "High Pressure Washers",
+    "price": 25000,
+    "oldPrice": 28000,
+    "description": "2000 PSI high pressure washer for multiple cleaning tasks.",
+    "image": "images/products/44/main.png"
+  },
+  {
+    "id": 45,
+    "name": "Sonali Pressure Washer SP-1800",
+    "category": "High Pressure Washers",
+    "price": 22000,
+    "oldPrice": 25000,
+    "description": "1800 PSI washer with adjustable nozzle.",
+    "image": "images/products/45/main.png"
+  },
+  {
+    "id": 46,
+    "name": "Grace Power Washer GPW-2500",
+    "category": "High Pressure Washers",
+    "price": 28000,
+    "oldPrice": 32000,
+    "description": "2500 PSI washer for industrial use.",
+    "image": "images/products/46/main.png"
+  },
+  {
+    "id": 47,
+    "name": "Tanisha High Pressure Washer THW-1500",
+    "category": "High Pressure Washers",
+    "price": 20000,
+    "oldPrice": 23000,
+    "description": "1500 PSI washer perfect for home use.",
+    "image": "images/products/47/main.png"
+  },
+  {
+    "id": 48,
+    "name": "Loncin Pressure Washer LPW-2200",
+    "category": "High Pressure Washers",
+    "price": 24000,
+    "oldPrice": 27000,
+    "description": "2200 PSI washer with durable pump.",
+    "image": "images/products/48/main.png"
+  },
+  {
+    "id": 49,
+    "name": "Koshin Portable Pressure Washer KPW-1600",
+    "category": "High Pressure Washers",
+    "price": 21000,
+    "oldPrice": 24000,
+    "description": "Portable pressure washer with compact design.",
+    "image": "images/products/49/main.png"
+  },
+  {
+    "id": 50,
+    "name": "Sonali Industrial Pressure Washer SIP-3000",
+    "category": "High Pressure Washers",
+    "price": 35000,
+    "oldPrice": 39000,
+    "description": "3000 PSI heavy-duty industrial pressure washer.",
+    "image": "images/products/50/main.png"
+  },
+  {
+    "id": 51,
+    "name": "Koshin Hedge Trimmer KT-50",
+    "category": "Hedge Trimmers",
+    "price": 15000,
+    "oldPrice": 17500,
+    "description": "50cm blade hedge trimmer with ergonomic grip.",
+    "image": "images/products/51/main.png"
+  },
+  {
+    "id": 52,
+    "name": "Sonali Hedge Trimmer SH-45",
+    "category": "Hedge Trimmers",
+    "price": 14000,
+    "oldPrice": 16000,
+    "description": "45cm blade trimmer for precise trimming.",
+    "image": "images/products/52/main.png"
+  },
+  {
+    "id": 53,
+    "name": "Grace Hedge Trimmer GH-55",
+    "category": "Hedge Trimmers",
+    "price": 16000,
+    "oldPrice": 18000,
+    "description": "55cm double-action blade for smooth operation.",
+    "image": "images/products/53/main.png"
+  },
+  {
+    "id": 54,
+    "name": "Tanisha Hedge Trimmer TH-40",
+    "category": "Hedge Trimmers",
+    "price": 13000,
+    "oldPrice": 15000,
+    "description": "40cm blade hedge trimmer for home gardens.",
+    "image": "images/products/54/main.png"
+  },
+  {
+    "id": 55,
+    "name": "Pruning Shears",
+    "category": "Garden Tools",
+    "price": 500,
+    "oldPrice": 700,
+    "description": "High-quality pruning shears for precise cutting.",
+    "image": "images/products/55/main.png"
+  },
+  {
+    "id": 56,
+    "name": "Garden Shovel",
+    "category": "Garden Tools",
+    "price": 800,
+    "oldPrice": 1000,
+    "description": "Sturdy shovel for digging and planting.",
+    "image": "images/products/56/main.png"
+  },
+  {
+    "id": 57,
+    "name": "Garden Rake",
+    "category": "Garden Tools",
+    "price": 600,
+    "oldPrice": 800,
+    "description": "Durable rake for levelling soil.",
+    "image": "images/products/57/main.png"
+  },
+  {
+    "id": 58,
+    "name": "Hand Trowel",
+    "category": "Garden Tools",
+    "price": 350,
+    "oldPrice": 500,
+    "description": "Compact trowel perfect for transplanting.",
+    "image": "images/products/58/main.png"
+  },
+  {
+    "id": 59,
+    "name": "Watering Can",
+    "category": "Garden Tools",
+    "price": 400,
+    "oldPrice": 550,
+    "description": "Metal watering can with long spout.",
+    "image": "images/products/59/main.png"
+  },
+  {
+    "id": 60,
+    "name": "Hose Pipe",
+    "category": "Garden Tools",
+    "price": 1500,
+    "oldPrice": 1800,
+    "description": "20-meter garden hose for watering.",
+    "image": "images/products/60/main.png"
+  },
+  {
+    "id": 61,
+    "name": "Garden Fork",
+    "category": "Garden Tools",
+    "price": 700,
+    "oldPrice": 900,
+    "description": "4-prong fork for loosening soil.",
+    "image": "images/products/61/main.png"
+  },
+  {
+    "id": 62,
+    "name": "Wheelbarrow",
+    "category": "Garden Tools",
+    "price": 3000,
+    "oldPrice": 3500,
+    "description": "Heavy-duty wheelbarrow for transporting soil.",
+    "image": "images/products/62/main.png"
+  },
+  {
+    "id": 63,
+    "name": "Sprayer Bottle",
+    "category": "Garden Tools",
+    "price": 300,
+    "oldPrice": 450,
+    "description": "Handheld sprayer for pesticide application.",
+    "image": "images/products/63/main.png"
+  },
+  {
+    "id": 64,
+    "name": "Plant Pots Set",
+    "category": "Garden Tools",
+    "price": 1000,
+    "oldPrice": 1200,
+    "description": "Set of durable plant pots for gardening.",
+    "image": "images/products/64/main.png"
+  },
+  {
+    "id": 65,
+    "name": "Garden Gloves",
+    "category": "Garden Tools",
+    "price": 250,
+    "oldPrice": 350,
+    "description": "Protective gloves for gardening tasks.",
+    "image": "images/products/65/main.png"
+  },
+  {
+    "id": 66,
+    "name": "Weeder Tool",
+    "category": "Garden Tools",
+    "price": 450,
+    "oldPrice": 600,
+    "description": "Ergonomic weeder for removing weeds.",
+    "image": "images/products/66/main.png"
+  },
+  {
+    "id": 67,
+    "name": "Soil Tester Kit",
+    "category": "Garden Tools",
+    "price": 1200,
+    "oldPrice": 1500,
+    "description": "Kit to test soil pH and nutrients.",
+    "image": "images/products/67/main.png"
+  },
+  {
+    "id": 68,
+    "name": "Garden Hoe",
+    "category": "Garden Tools",
+    "price": 650,
+    "oldPrice": 850,
+    "description": "Essential hoe for tilling and weeding.",
+    "image": "images/products/68/main.png"
+  },
+  {
+    "id": 69,
+    "name": "Leaf Blower",
+    "category": "Garden Tools",
+    "price": 3500,
+    "oldPrice": 4000,
+    "description": "Electric leaf blower for yard cleaning.",
+    "image": "images/products/69/main.png"
+  }
+]
