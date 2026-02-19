@@ -1,0 +1,67 @@
+/* Accessibility and focus states */
+a:focus, button:focus {
+    outline: 3px solid #2E7D32;
+    outline-offset: 2px;
+}
+
+input[type="email"]:focus {
+    border: 2px solid #2E7D32;
+}
+
+button:focus {
+    background-color: #F39C12;
+}
+
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.site-header {
+    background-color: #2E7D32;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.site-name {
+    font-size: 2rem;
+    color: white;
+    font-weight: bold;
+}
+
+.site-name-bengali {
+    font-size: 1rem;
+    color: white;
+    font-weight: normal;
+}
+
+/* Product page */
+.product-page {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.product-info {
+    width: 40%;
+}
+
+.product-info h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2E7D32;
+}
+
+.product-gallery img {
+    width: 100%;
+}
+
+.product-price {
+    font-size: 1.5rem;
+    color: #F39C12;
+}
+
+.product-description {
+    margin-top: 20px;
+}

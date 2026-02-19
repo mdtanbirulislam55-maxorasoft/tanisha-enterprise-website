@@ -1,0 +1,62 @@
+/*
+Theme Name: Tanisha Enterprise Child Theme
+Theme URI: https://www.tanisha-enterprise.com/
+Description: A child theme for Tanisha Enterprise WooCommerce site
+Author: Tanisha Enterprise
+Author URI: https://www.tanisha-enterprise.com/
+Template: [parent-theme-name]  /* Replace with your parent theme name */
+Version: 1.0.0
+Text Domain: tanisha-child
+*/
+
+/* Custom Styles */
+body {
+  background-color: #F5F5F5; /* Light gray background */
+  color: #333333; /* Dark gray text */
+}
+
+a {
+  color: #2E7D32; /* Dark Green */
+}
+
+a:hover {
+  color: #F39C12; /* Orange on hover */
+}
+
+/* Header */
+.site-header {
+  background-color: #2E7D32;
+  padding: 20px 0;
+  text-align: center;
+  color: white;
+}
+
+.site-header .brand-name {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.site-header .brand-name span {
+  display: block;
+  font-size: 16px;
+  font-weight: normal;
+  margin-top: 5px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #2E7D32;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.site-footer a {
+  color: white;
+}
+
+.site-footer a:hover {
+  color: #F39C12; /* On hover */
+}
+
+/* Add custom styles here */
